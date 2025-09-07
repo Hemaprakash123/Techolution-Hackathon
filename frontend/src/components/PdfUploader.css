@@ -1,0 +1,103 @@
+.pdf-uploader-container {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.uploader-title {
+    color: #007bff;
+    margin-bottom: 25px;
+}
+
+.file-input-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.file-input {
+    width: 0.1px;
+    height: 0.1px;
+    opacity: 0;
+    overflow: hidden;
+    position: absolute;
+    z-index: -1;
+}
+
+.file-label {
+    font-size: 1.1em;
+    font-weight: 700;
+    color: #fff;
+    background-color: #6c757d;
+    display: inline-block;
+    cursor: pointer;
+    padding: 12px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.file-label:hover {
+    background-color: #5a6268;
+}
+
+.upload-button {
+    padding: 12px 25px;
+    font-size: 1em;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.upload-button:hover:not(:disabled) {
+    background-color: #0056b3;
+}
+
+.upload-button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.error-message {
+    color: #dc3545;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.analysis-results {
+    margin-top: 30px;
+    text-align: left;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.analysis-results h3 {
+    color: #28a745;
+    margin-bottom: 15px;
+}
+
+.analysis-results p {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.analysis-results strong {
+    color: #333;
+}
+
+.raw-response {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto;
+    font-size: 0.85em;
+    max-height: 300px;
+    margin-top: 15px;
+}

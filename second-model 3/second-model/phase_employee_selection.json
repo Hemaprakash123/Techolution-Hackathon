@@ -1,0 +1,19 @@
+[
+  {
+    "phase_name": "Design",
+    "selected_employees": [
+      {
+        "employee_name": "Carol Lee",
+        "reason": "Semantic similarity: 0.8053, availability overlap: 91 days, role: Intern, salary: 12000"
+      },
+      {
+        "employee_name": "Bob Smith",
+        "reason": "Semantic similarity: 0.5390, availability overlap: 84 days, role: Part Time, salary: 45000"
+      },
+      {
+        "employee_name": "Alice Johnson",
+        "reason": "Semantic similarity: 0.3257, availability overlap: 112 days, role: Full Time, salary: 85000"
+      }
+    ]
+  }
+]

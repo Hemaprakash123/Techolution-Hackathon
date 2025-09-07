@@ -1,0 +1,82 @@
+{
+  "Employee": {
+    "description": "Employee schema for the project management system",
+    "properties": {
+      "employee_name": {
+        "type": "string",
+        "required": true,
+        "description": "Full name of the employee",
+        "example": "John Smith"
+      },
+      "email": {
+        "type": "string",
+        "format": "email",
+        "description": "Employee's email address",
+        "example": "john.smith@company.com"
+      },
+      "employee_role": {
+        "type": "string",
+        "enum": ["Full Time", "Part Time", "Intern", "Contractor", "Senior", "Junior", "Lead"],
+        "description": "Employment type and level",
+        "example": "Full Time"
+      },
+      "skill_set": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Array of technical skills",
+        "example": ["JavaScript", "React", "Node.js", "Python", "MongoDB"]
+      },
+      "previous_projects": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "List of previous project names or descriptions",
+        "example": ["E-commerce Platform", "Mobile App Development", "Data Analytics Dashboard"]
+      },
+      "availabilityStart": {
+        "type": "string",
+        "format": "date",
+        "description": "Start date of availability",
+        "example": "2025-01-01"
+      },
+      "availabilityEnd": {
+        "type": "string",
+        "format": "date",
+        "description": "End date of availability",
+        "example": "2025-12-31"
+      },
+      "capacityHours": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 80,
+        "description": "Total hours per week the employee can work",
+        "example": 40
+      },
+      "committedHours": {
+        "type": "number",
+        "minimum": 0,
+        "description": "Hours already committed to other projects",
+        "example": 20
+      },
+      "salary": {
+        "type": "number",
+        "minimum": 0,
+        "description": "Annual salary in USD",
+        "example": 75000
+      },
+      "tags": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Additional tags for categorization",
+        "example": ["frontend", "senior", "remote"]
+      }
+    },
+    "required": ["employee_name"],
+    "additionalProperties": false
+  }
+}

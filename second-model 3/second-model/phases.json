@@ -1,0 +1,14 @@
+[
+    {
+      "_id": 1,
+      "duration": 1,
+      "name": "Design",
+      "skills": [
+        {
+          "skill_name": "UI/UX Design",
+          "team_size": 2
+        }
+      ],
+      "tech_stack": ["Figma", "Adobe XD"] 
+    }
+  ]

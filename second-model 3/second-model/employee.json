@@ -1,0 +1,42 @@
+[
+    {
+      "employee_name": "Alice Johnson",
+      "skill_set": ["Python", "Machine Learning", "Data Analysis"],
+      "employee_role": "Full Time",
+      "previous_projects": ["Customer Segmentation", "Sales Forecasting"],
+      "availability": "2025-09-10 to 2025-12-31",
+      "salary": 85000
+    },
+    {
+      "employee_name": "Bob Smith",
+      "skill_set": ["JavaScript", "React", "Node.js"],
+      "employee_role": "Part Time",
+      "previous_projects": ["E-commerce Platform", "Internal Dashboard"],
+      "availability": "2025-09-07 to 2025-11-30",
+      "salary": 45000
+    },
+    {
+      "employee_name": "Carol Lee",
+      "skill_set": ["UI/UX Design", "Figma", "Adobe XD"],
+      "employee_role": "Intern",
+      "previous_projects": ["Mobile App Redesign", "Website Revamp"],
+      "availability": "2025-09-15 to 2025-12-15",
+      "salary": 12000
+    },
+    {
+      "employee_name": "David Kim",
+      "skill_set": ["AWS", "Docker", "Kubernetes", "Python"],
+      "employee_role": "Full Time",
+      "previous_projects": ["Cloud Migration", "Microservices Architecture"],
+      "availability": "2025-09-01 to 2026-03-31",
+      "salary": 95000
+    },
+    {
+      "employee_name": "Eva Martinez",
+      "skill_set": ["Java", "Spring Boot", "SQL"],
+      "employee_role": "Part Time",
+      "previous_projects": ["Inventory Management System", "Payment Gateway Integration"],
+      "availability": "2025-10-01 to 2025-12-20",
+      "salary": 50000
+    }
+  ]
