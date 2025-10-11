@@ -9,7 +9,7 @@ const path = require('path');
 
 console.log('Starting backend server...');
 
-// Change to backend directory
+// Change to backend directory Sampath
 process.chdir(path.join(__dirname, 'backend'));
 
 // Start the server
